@@ -1,0 +1,6 @@
+{
+  "name": "TableBridge",
+  "description": "Surplus food donation and waste reduction platform connecting restaurants and hostels with local collection organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
